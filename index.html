@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Yubo: a US creator programme, week one (concept by Dhruv Paleja)</title>
+<meta property="og:title" content="32 live Yubo ads in the US. 0 made with creators.">
+<meta property="og:image" content="after.png">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#f8ff30;--k:#0d0d0d;--p:#7318ff}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.55 Inter,system-ui,sans-serif;color:var(--k);background:#fff}
+.top{font:12px/1 ui-monospace,monospace;color:#6b7075;text-align:center;padding:10px;border-bottom:1px solid #eceef0}
+.hero{background:var(--y);padding:56px 24px 48px;text-align:center}
+.hero .mark{font:28px Anton,sans-serif;letter-spacing:.02em;margin-bottom:18px}
+h1{font:clamp(40px,6vw,86px)/1.16 Anton,sans-serif;text-transform:uppercase;max-width:1100px;margin:14px auto 0;letter-spacing:.005em}
+h1 em{font-style:normal;background:var(--k);color:var(--y);padding:4px 18px;display:inline-block;margin-top:16px;line-height:1.05;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sub{font-size:19px;max-width:760px;margin:20px auto 0;font-weight:500}
+.ba{max-width:1180px;margin:-28px auto 0;padding:0 24px;display:grid;grid-template-columns:1fr 1.4fr;gap:18px;position:relative}
+.today{background:var(--k);color:#fff;border-radius:20px;padding:26px}
+.tag{display:inline-block;font:700 11px ui-monospace,monospace;padding:6px 10px;border-radius:99px;background:#fff;color:var(--k);margin-bottom:14px}
+.stat{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:10px 0;border-bottom:1px solid #2a2a2a;padding-bottom:10px}
+.stat span{flex-basis:100%}.stat b{font:42px Anton,sans-serif;min-width:96px;white-space:nowrap;color:var(--y)}.stat span{font-size:14px;color:#ddd}
+.today p.s{font-size:12px;color:#999;margin-top:10px}
+.newbox{background:#f4efff;border-radius:20px;padding:26px}
+.tag.n{background:var(--p);color:#fff}
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plan div{background:#fff;border-radius:14px;padding:12px 14px;font-size:14px}.plan b{display:block;color:var(--p);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+section{max-width:1180px;margin:0 auto;padding:64px 24px 0}
+h2{font:40px/1 Anton,sans-serif;text-transform:uppercase;margin-bottom:8px}
+.lead{color:#444;margin-bottom:26px;max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.meta{margin-top:12px}.meta b{display:block;color:var(--p);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.meta h3{font-size:18px;font-weight:800;margin:2px 0 6px}.meta p{font-size:14px;color:#444}
+.script{margin-top:10px;background:#f6f6f6;border-radius:12px;padding:12px 14px;font-size:13px}.script i{font-style:normal;color:var(--p);font-weight:700}
+.ad{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:var(--k);box-shadow:0 24px 60px rgba(0,0,0,.25);border:6px solid #111;color:#fff}
+.ui{position:absolute;left:12px;right:12px;top:14px;display:flex;align-items:center;gap:8px;z-index:9;font-size:11px;font-weight:700}
+.ui .av{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--p),#ff5fa2)}
+.prog{position:absolute;top:6px;left:12px;right:12px;height:3px;background:rgba(255,255,255,.3);border-radius:3px;z-index:9;overflow:hidden}
+.prog i{display:block;height:100%;background:#fff;animation:prog 8s linear infinite}@keyframes prog{from{width:0}to{width:100%}}
+.side{position:absolute;right:10px;bottom:110px;z-index:9;display:grid;gap:14px;font-size:10px;text-align:center;font-weight:700}
+.side span{display:block;font-size:20px}
+.cap2{position:absolute;left:14px;right:60px;bottom:58px;z-index:9;font-size:11px;font-weight:600;line-height:1.35}
+.cta{position:absolute;left:12px;right:12px;bottom:14px;z-index:9;background:var(--y);color:var(--k);border-radius:10px;padding:9px 12px;font-size:12px;font-weight:800;display:flex;justify-content:space-between}
+.hook{position:absolute;left:14px;right:14px;z-index:6;font:26px/1.05 Anton,sans-serif;text-transform:uppercase}
+.hook .hl{background:var(--y);color:var(--k);padding:0 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* app room mock */
+.room{position:absolute;left:14px;right:58px;top:38%;z-index:5;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.room div{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;font-size:34px;position:relative}
+.room div:after{content:attr(data-n);position:absolute;left:6px;bottom:5px;font-size:9px;font-weight:700;background:rgba(0,0,0,.45);padding:1px 5px;border-radius:5px}
+.live{display:inline-block;background:#ff3b5c;color:#fff;font-size:10px;font-weight:800;border-radius:5px;padding:1px 6px}
+.a1{animation:in1 8s infinite}.a2{animation:in2 8s infinite}.a3{animation:in3 8s infinite}.a4{animation:in4 8s infinite}
+@keyframes in1{0%{opacity:0;transform:translateY(14px)}6%,40%{opacity:1;transform:none}46%,100%{opacity:0}}
+@keyframes in2{0%,42%{opacity:0;transform:translateY(14px)}50%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes in3{0%,20%{opacity:0;transform:scale(.9)}28%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes in4{0%,58%{opacity:0;transform:translateY(14px)}66%,94%{opacity:1;transform:none}100%{opacity:0}}
+.pop{animation:pop 2s ease-in-out infinite}@keyframes pop{50%{transform:scale(1.06)}}
+.week{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.day{border:2px solid var(--k);border-radius:16px;padding:16px}.day b{font:24px Anton,sans-serif;display:block}.day p{font-size:13px;color:#333;margin-top:6px}
+.brief{background:var(--k);color:#fff;border-radius:20px;padding:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.brief h4{color:var(--y);font:20px Anton,sans-serif;text-transform:uppercase}.brief li{font-size:13px;color:#ddd;margin:6px 0 0 16px}
+.me{max-width:1180px;margin:70px auto 0;padding:0 24px}
+.mebox{background:var(--y);border-radius:22px;padding:30px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.mebox a{color:var(--k);font-weight:800}
+footer{max-width:1180px;margin:50px auto 0;padding:22px 24px 40px;border-top:1px solid #eceef0;font-size:12px;color:#6b7075}
+@media(max-width:900px){.ba,.brief{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.week{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid,.plan{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">Unsolicited concept for Yubo · made by Dhruv Paleja · for the Social &amp; Influencer Specialist role</div>
+
+<div class="hero">
+ <div class="mark">YUBO</div>
+ <h1>32 live US ads.<br><em>Zero made with creators.</em></h1>
+ <p class="sub">Every Yubo ad in the US runs from the brand page, and they can't agree on the user count. Below: six creator formats ready to brief, and how I'd stand up the nano and micro programme in week one.</p>
+</div>
+
+<div class="ba">
+ <div class="today">
+  <span class="tag">TODAY · Meta Ad Library, US, 5 Dec 2026</span>
+  <div class="stat"><b>0 / 32</b><span>live US ads made with a creator (all run as the Yubo page)</span></div>
+  <div class="stat"><b>40M vs 80M</b><span>11 ads say "40M+ people", 10 say "80M+". Pick one.</span></div>
+  <div class="stat"><b>21</b><span>open with a user count, not a feeling</span></div>
+  <p class="s">Counted from the active ads Meta shows for "yubo" in the United States.</p>
+ </div>
+ <div class="newbox">
+  <span class="tag n">NEW · what changes</span>
+  <div class="plan">
+   <div><b>Creators</b>30 US nano/micro creators briefed in week one</div>
+   <div><b>Hooks</b>6 native formats instead of one brand voice</div>
+   <div><b>Proof</b>One user count, used everywhere</div>
+   <div><b>Learning</b>A weekly hook scoreboard: creator × hook × installs</div>
+  </div>
+ </div>
+</div>
+
+<section>
+ <h2>Six creator formats</h2>
+ <p class="lead">Each loops like a TikTok (8 seconds). The on-screen lines use Yubo's own words where they exist ("house party energy, but online", "no likes, no follows"). Creators shoot them their way; the brief keeps the safety and disclosure rules.</p>
+ <div class="grid">
+
+  <div>
+   <div class="ad" style="background:linear-gradient(180deg,#1b1b1b,#0d0d0d)">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>@creator · Paid partnership with Yubo</div>
+    <div class="hook a1" style="top:16%">POV: you moved for college and know <span class="hl">0 people</span></div>
+    <div class="hook a2" style="top:14%;font-size:22px">Day 3. I'm in a live with 4 people from my state.</div>
+    <div class="room a2"><div style="background:#7318ff" data-n="maya">🎧</div><div style="background:#ff5fa2" data-n="jo">🍕</div><div style="background:#2bd9a6" data-n="you">🙋</div><div style="background:#ffb020" data-n="theo">🎮</div></div>
+    <div class="side"><div><span>♥</span>48K</div><div><span>💬</span>1.2K</div><div><span>↗</span>Share</div></div>
+    <div class="cta">Get Yubo <span>↓</span></div>
+   </div>
+   <div class="meta"><b>01 · POV</b><h3>The new-city feeling</h3><p>Fall and January move-ins are peak loneliness. Creator films the empty dorm, then the live room.</p>
+   <div class="script"><i>0–2s</i> Empty room, text hook. <i>2–6s</i> Screen-record of a Yubo live. <i>6–8s</i> "ok I have plans Friday."</div></div>
+  </div>
+
+  <div>
+   <div class="ad" style="background:var(--p)">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>@creator · Paid partnership with Yubo</div>
+    <div class="hook a1" style="top:16%">House party energy,<br><span class="hl">but online</span></div>
+    <div class="room a3"><div style="background:#0d0d0d" data-n="live 1">🪩</div><div style="background:#f8ff30" data-n="live 2">🎤</div><div style="background:#ff5fa2" data-n="live 3">🕹️</div><div style="background:#2bd9a6" data-n="live 4">😂</div></div>
+    <div class="hook a4" style="top:16%;font-size:22px"><span class="live">LIVE</span> jumping between rooms at 2am like</div>
+    <div class="side"><div><span>♥</span>91K</div><div><span>💬</span>3.4K</div><div><span>↗</span>Share</div></div>
+    <div class="cta">Get Yubo <span>↓</span></div>
+   </div>
+   <div class="meta"><b>02 · Room-hopping</b><h3>Your line, a creator's voice</h3><p>"House party energy, but online" already runs in 7 ads. Said by a creator, room-hopping on screen, it stops being a claim.</p>
+   <div class="script"><i>0–2s</i> Hook text on a fast montage. <i>2–8s</i> Swipes through four live rooms, reacting to each.</div></div>
+  </div>
+
+  <div>
+   <div class="ad" style="background:#fff;color:var(--k)">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>@creator · Paid partnership with Yubo</div>
+    <div class="hook a1" style="top:16%">Apps that want your likes<br>vs. <span class="hl">Yubo</span></div>
+    <div class="a2" style="position:absolute;left:14px;right:14px;top:22%;z-index:5;display:grid;gap:10px;font-weight:800">
+     <div style="background:#f2f2f2;border-radius:14px;padding:14px">❌ count followers<br>❌ chase likes<br>❌ scroll alone</div>
+     <div style="background:var(--y);border-radius:14px;padding:14px">✅ no likes, no follows<br>✅ hang out live<br>✅ actually talk</div>
+    </div>
+    <div class="side" style="color:var(--k)"><div><span>♥</span>33K</div><div><span>💬</span>870</div><div><span>↗</span>Share</div></div>
+    <div class="cta" style="background:var(--k);color:var(--y)">Get Yubo <span>↓</span></div>
+   </div>
+   <div class="meta"><b>03 · Versus</b><h3>Say the thing that's different</h3><p>Yubo's best positioning (no likes, no follows) isn't in a single current ad. A versus card is a native TikTok format.</p>
+   <div class="script"><i>0–3s</i> Creator rolls eyes at a like-count. <i>3–8s</i> Opens Yubo, joins a live, laughs.</div></div>
+  </div>
+
+  <div>
+   <div class="ad" style="background:#0d0d0d">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>@creator · stitch</div>
+    <div class="a1" style="position:absolute;left:14px;right:14px;top:14%;z-index:5;background:#222;border-radius:14px;padding:14px;font-size:13px">💬 <b>@someone</b><br>"how do you even make friends after high school??"</div>
+    <div class="hook a2" style="top:16%;font-size:24px">Not a joke: I met my <span class="hl">gaming squad</span> in a Yubo live</div>
+    <div class="room a4" style="top:46%"><div style="background:#7318ff" data-n="sam">🎮</div><div style="background:#ff5fa2" data-n="lee">🎮</div><div style="background:#2bd9a6" data-n="ari">🎮</div><div style="background:#ffb020" data-n="me">🎮</div></div>
+    <div class="side"><div><span>♥</span>120K</div><div><span>💬</span>5K</div><div><span>↗</span>Share</div></div>
+    <div class="cta">Get Yubo <span>↓</span></div>
+   </div>
+   <div class="meta"><b>04 · Stitch</b><h3>Answer the question Gen Z asks</h3><p>Stitch a real "how do you make friends" video (with permission). Only creators who really use Yubo say the squad line.</p>
+   <div class="script"><i>0–2s</i> Stitched question. <i>2–8s</i> Creator's true story, Yubo on screen.</div></div>
+  </div>
+
+  <div>
+   <div class="ad" style="background:var(--y);color:var(--k)">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>@creator · Paid partnership with Yubo</div>
+    <div class="hook a1" style="top:16%">Rating Yubo lives<br>at 1am 🧐</div>
+    <div class="a2" style="position:absolute;left:14px;right:14px;top:24%;z-index:5;display:grid;gap:8px;font-weight:800;font-size:14px">
+     <div style="background:#fff;border-radius:12px;padding:10px">🎤 karaoke room <span style="float:right">9/10</span></div>
+     <div style="background:#fff;border-radius:12px;padding:10px">📚 "study with me" <span style="float:right">7/10</span></div>
+     <div style="background:#fff;border-radius:12px;padding:10px">🕹️ kart-racing trash talk <span style="float:right">11/10</span></div>
+     <div style="background:#fff;border-radius:12px;padding:10px" class="pop">🍕 debating pineapple pizza <span style="float:right">10/10</span></div>
+    </div>
+    <div class="side" style="color:var(--k)"><div><span>♥</span>64K</div><div><span>💬</span>2.1K</div><div><span>↗</span>Share</div></div>
+    <div class="cta" style="background:var(--k);color:var(--y)">Get Yubo <span>↓</span></div>
+   </div>
+   <div class="meta"><b>05 · Rating series</b><h3>A series, not a one-off</h3><p>Recurring formats build a following on Yubo's own channels. One creator, one episode a week.</p>
+   <div class="script"><i>0–2s</i> "Rating Yubo lives at 1am." <i>2–8s</i> Four quick rooms, scores on screen. Ends "part 2?"</div></div>
+  </div>
+
+  <div>
+   <div class="ad" style="background:linear-gradient(160deg,#7318ff,#0d0d0d)">
+    <div class="prog"><i></i></div><div class="ui"><span class="av"></span>@creator · Paid partnership with Yubo</div>
+    <div class="hook a1" style="top:16%">Things my friends think are weird but <span class="hl">just make sense</span></div>
+    <div class="a2" style="position:absolute;left:14px;right:14px;top:28%;z-index:5;font:700 17px/1.6 Inter,sans-serif">1. Ice in milk<br>2. Sleeping with socks on<br>3. Hanging out with strangers on Yubo on a Tuesday</div>
+    <div class="side"><div><span>♥</span>210K</div><div><span>💬</span>9K</div><div><span>↗</span>Share</div></div>
+    <div class="cta">Get Yubo <span>↓</span></div>
+   </div>
+   <div class="meta"><b>06 · Trend</b><h3>Ride a format that's already moving</h3><p>Slot Yubo into a list trend as item #3, so it reads like the creator, not an ad.</p>
+   <div class="script"><i>0–8s</i> List trend, trending sound, Yubo as the last item with a screen flash.</div></div>
+  </div>
+
+ </div>
+</section>
+
+<section>
+ <h2>Week one of the programme</h2>
+ <p class="lead">What I would do in the first five days of the six-month contract, so the first creator videos are live by week two.</p>
+ <div class="week">
+  <div class="day"><b>MON</b><p>Pull 150 US creators (5K–100K) in college life, gaming, "moving cities" and comedy, from TikTok search and Creative Center trends.</p></div>
+  <div class="day"><b>TUE</b><p>Vet for audience age and location, brand safety, and real engagement. Shortlist 50.</p></div>
+  <div class="day"><b>WED</b><p>Send the one-page brief below. Flat fee plus an install bonus through a tracked link.</p></div>
+  <div class="day"><b>THU</b><p>Sign 30. Each picks two of the six formats. Disclosure and safety rules signed off with Legal.</p></div>
+  <div class="day"><b>FRI</b><p>Scoreboard live: creator × hook × views × installs. Next week's briefs start from the winners.</p></div>
+ </div>
+ <div class="brief">
+  <div><h4>The brief</h4><ul><li>What Yubo is in one line: live rooms, no likes, no follows</li><li>Pick 2 of the 6 formats, shoot it your way</li><li>First second = the hook, on screen and said</li></ul></div>
+  <div><h4>Must</h4><ul><li>#ad / Paid partnership label on every post</li><li>Only adults on camera, 18+ audience</li><li>Real use only: no invented friend stories</li></ul></div>
+  <div><h4>Measure</h4><ul><li>Tracked link per creator</li><li>3-second hold rate and installs per 1K views</li><li>Best 20% of creators get a monthly retainer</li></ul></div>
+ </div>
+</section>
+
+<div class="me"><div class="mebox"><div><b style="font-size:18px">Dhruv Paleja</b><br>Short-form video editor and UGC creator (Premiere, CapCut, DaVinci, Google Flow); I run Meta and Google ads and manage a public figure's Instagram. Remote, freelance, can start now.</div><a href="https://dhruvpaleja.vercel.app">dhruvpaleja.vercel.app →</a></div></div>
+<footer>Unsolicited redesign concept by Dhruv Paleja, not affiliated with Yubo. Ad counts are from the Meta Ad Library (US, 5 Dec 2026); quoted lines are from Yubo's own ads and job post. Engagement numbers on the mock-ups are illustrative placeholders, not real data. These are concept mock-ups, not live ads.</footer>
+</body>
+</html>
